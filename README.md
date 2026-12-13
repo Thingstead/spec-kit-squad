@@ -5,7 +5,7 @@ A [Spec Kit](https://github.com/github/spec-kit) extension that bridges
 synchronizing an AI agent team directly from your spec.
 
 **Deprecated.** Active maintenance has ended. The source and
-[release v1.3.0](https://github.com/jwill824/spec-kit-squad/releases/tag/v1.3.0)
+[release v1.3.0](https://github.com/Thingstead/spec-kit-squad/releases/tag/v1.3.0)
 remain available for existing users.
 
 **Speckit generates the *what*** (spec → plan → tasks).  
@@ -48,7 +48,7 @@ npm install -g @bradygaster/squad-cli
 ## Installation
 
 ```bash
-specify extension add squad --from https://github.com/jwill824/spec-kit-squad/archive/refs/tags/v1.3.0.zip
+specify extension add squad --from https://github.com/Thingstead/spec-kit-squad/archive/refs/tags/v1.3.0.zip
 ```
 
 Or for local development:
